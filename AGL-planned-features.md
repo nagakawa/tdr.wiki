@@ -6,3 +6,8 @@
 ## Primitive objects
 
 * As in DNH.
+
+## Text objects
+
+* Use a layout library to support complex text rendering.
+* Perhaps a markup language to add ruby text, etc.?
