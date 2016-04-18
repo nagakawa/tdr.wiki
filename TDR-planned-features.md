@@ -27,3 +27,7 @@ So points:
 * Use instancing to speed up rendering
 * Use qtrees to speed up collision detection
 * Collision classes
+
+## Background scenes
+
+* Create light emitter objects as well as others
