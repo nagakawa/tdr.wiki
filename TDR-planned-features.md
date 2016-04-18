@@ -27,6 +27,8 @@ So points:
 * Use instancing to speed up rendering
 * Use qtrees to speed up collision detection
 * Collision classes
+* Hitbox radius vs. visual radius
+* Don't forget lasers! (Perhaps render and manage them separately?)
 
 ## Background scenes
 
