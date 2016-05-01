@@ -29,6 +29,7 @@ So points:
 * Collision classes
 * Hitbox radius vs. visual radius
 * Don't forget lasers! (Perhaps render and manage them separately?)
+* Don't forget graze info! (time to next graze; frequency of graze)
 
 ## Background scenes
 
